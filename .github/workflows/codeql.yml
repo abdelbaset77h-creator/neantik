@@ -33,7 +33,7 @@ jobs:
       - name: Build full Apple Silicon source graph for analysis
         run: swift build --disable-sandbox --arch arm64
       - name: Analyze Swift
-        uses: github/codeql-action/analyze@7211b7c8077ea37d8641b6271f6a365a22a5fbfa # v4.36.0
+        uses: github/codeql-action/analyze@819595899d1cfe1cc8699600736abce75d59edb3 # v4.39.6
 
   python:
     name: Python
@@ -50,4 +50,4 @@ jobs:
           languages: python
           build-mode: none
       - name: Analyze Python
-        uses: github/codeql-action/analyze@7211b7c8077ea37d8641b6271f6a365a22a5fbfa # v4.36.0
+        uses: github/codeql-action/analyze@819595899d1cfe1cc8699600736abce75d59edb3 # v4.39.6
